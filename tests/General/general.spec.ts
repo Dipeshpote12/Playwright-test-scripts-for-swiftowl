@@ -4,7 +4,7 @@ import dotenv from 'dotenv';
 dotenv.config();
 test.describe('general', {
 
-  tag: '@generalmodule'
+  tag: '@General'
 
 }, () => {
 
